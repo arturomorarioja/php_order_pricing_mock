@@ -6,7 +6,7 @@ The system under test is part of an e-commerce platform: an order pricing servic
 There are 3 test files run with corresponding commands:
 - `composer run test:basic` runs `tests/OrderPricingServiceTest.php`. Simple positive test case using mocking and following the AAA pattern
 - `composer run test:positive` runs `tests/OrderPricingServicePositiveTest.php`. Parameterised test showcasing positive testing
-- `composer run test:negative` runs `tests/OrderPricingServiceNegativeTest.php`. Parameterised test showcasing negative testing. These tests fail, since the data validation they check is not yet implemented
+- `composer run test:negative` runs `tests/OrderPricingServiceNegativeTest.php`. Parameterised test showcasing negative testing. These tests fail, since the data validation they check is not yet implemented. In a real life situation they could be designed and written, but not executed until the corresponding services are ready.
 
 ## Tools
 PHPUnit10 / PHP8
